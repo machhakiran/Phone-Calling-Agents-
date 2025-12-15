@@ -6,7 +6,7 @@
 </br>
 
 <p align="center">
-    <img src="static/main_gh_image.png" alt="Architecture" width="600">
+<img width="1024" height="1280" alt="image" src="https://github.com/user-attachments/assets/e2a49471-4dcb-4478-8db1-720764dda998" />
 </p>
 
 
